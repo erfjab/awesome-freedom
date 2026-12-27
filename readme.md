@@ -22,6 +22,7 @@ This repository curates an awesome collection of panels, scripts, bots, and tuto
 - [v2rayNG](https://github.com/2dust/v2rayNG) by [@2dust](https://github.com/2dust)
 - [X-flutter](https://github.com/XTLS/X-flutter) by [@XTLS](https://github.com/XTLS)
 - [Amnezia VPN](https://github.com/amnezia-vpn/amnezia-client) by [@amnezia-vpn](https://github.com/amnezia-vpn)
+- [Carbon](https://github.com/sinamp00/Carbon) by [@sinamp00](https://github.com/sinamp00)
 
 ### iOS & macOS (arm64)
 - [FoXray](https://apps.apple.com/app/foxray/id6448898396) by [@FoXray](https://apps.apple.com/app/foxray/id6448898396)
